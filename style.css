@@ -1,0 +1,106 @@
+/* Import police Roboto */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap");
+
+/* Global */
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #222;
+  color: #fff;
+}
+
+/* NAVIGATION */
+nav {
+  background-color: #333;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+}
+
+nav a {
+  text-decoration: underline;
+  color: #fff;
+  font-size: 16px;
+}
+
+/* État des liens */
+a:link,
+a:visited {
+  color: tomato;
+}
+
+a:hover {
+  color: orange;
+}
+
+a:active {
+  color: violet;
+}
+
+/* SECTIONS — même style pour simplifier */
+section {
+  background-color: #333;
+  padding: 20px;
+  margin-bottom: 15px;
+}
+
+/* Titres */
+section h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* Paragraphes */
+section p {
+  line-height: 1.5;
+}
+
+/* ARTICLE */
+article p {
+  font-weight: bold;
+  background-color: red;
+  color: #fff;
+  padding: 10px;
+}
+
+/* FORMULAIRE */
+form {
+  background-color: #222;
+  padding: 15px;
+  border: 1px solid #444;
+  margin-top: 10px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  background-color: #444;
+  border: 1px solid #666;
+  color: #fff;
+}
+
+form button {
+  padding: 8px 15px;
+  background-color: tomato;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: orange;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #333;
+  margin-top: 20px;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio – PROJET CSS</title>
+
+    <!-- Import Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVIGATION -->
+    <header>
+      <nav>
+        <a href="#Home">Home</a>
+        <a href="#About">About</a>
+        <a href="#work">Work</a>
+        <a href="#resume">Resume</a>
+        <a href="#Contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- SECTION HOME -->
+    <section id="Home">
+      <h1>Bienvenue sur mon Portfolio</h1>
+      <p>Découvrez mes projets, mon parcours et mes compétences.</p>
+    </section>
+
+    <!-- SECTION ABOUT -->
+    <section id="About">
+      <h1>À propos de moi</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur
+        eos error dolores, facilis quaerat veniam aliquid repellendus fuga
+        facere eligendi sed assumenda nostrum esse necessitatibus quas optio?
+        Excepturi atque dolorum.
+      </p>
+    </section>
+
+    <!-- SECTION WORK -->
+    <section id="work">
+      <h1>Mes travaux</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit
+        voluptatibus aperiam sed obcaecati, iure neque repellendus molestias
+        delectus autem.
+      </p>
+
+      <ul>
+        <li>Projet 1 : Site Web de Portfolio</li>
+        <li>Projet 2 : Application de gestion de tâches</li>
+        <li>Projet 3 : Blog personnel</li>
+        <li>Projet 4 : Boutique en ligne</li>
+      </ul>
+    </section>
+
+    <!-- SECTION RESUME -->
+    <section id="resume">
+      <h1>Mon résumé</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed obcaecati,
+        iure neque repellendus molestias delectus.
+      </p>
+    </section>
+
+    <!-- SECTION CV -->
+    <section id="CV">
+      <h1>Mon CV</h1>
+      <p>
+        Télécharger mon CV :
+        <a href="cv.pdf" download>Télécharger le CV</a>
+      </p>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="Contact">
+      <h1>Contactez-moi</h1>
+      <p>
+        Je suis disponible pour discuter de vos projets ou répondre à vos
+        questions.
+      </p>
+
+      <form action="#" method="POST">
+        <label for="name">Nom :</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Email :</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Message :</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <button type="submit">Envoyer</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2025 – Mon Portfolio. Tous droits réservés.</p>
+    </footer>
+  </body>
+</html>
